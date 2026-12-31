@@ -1,4 +1,4 @@
-# PMM Claude skills
+# Luciana PMM skills
 
 Claude skills I built for product marketing work. Each folder has a `SKILL.md` you can add to Claude or Claude Code. Company details were removed: fill in the `[placeholders]` with your own product and market.
 
@@ -8,8 +8,9 @@ Built by Luciana Gonella.
 |---|---|
 | [benchmark-lu](benchmark-lu/SKILL.md) | Layered competitive benchmark: how the market tells the story, white space and narrative angles for your company |
 | [framework-landing](framework-landing/SKILL.md) | Research framework to position a SaaS feature and prepare its landing page and GTM materials |
+| [datasheet](datasheet/SKILL.md) | Create, update, audit or adapt multi-page product datasheets in Figma, validating every claim against your product sources |
 
-Both skills are written in Spanish.
+All skills are written in Spanish.
 
 ## How to use
 
